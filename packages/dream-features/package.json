@@ -1,0 +1,44 @@
+{
+  "name": "@everdream/dream-features",
+  "version": "0.1.0",
+  "description": "EverDream video recording and facial emotion detection features",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "dependencies": {
+    "face-api.js": "^0.22.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.2.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "vite-plugin-dts": "^4.5.4"
+  },
+  "keywords": [
+    "everdream",
+    "video-recording",
+    "facial-analysis",
+    "emotion-detection",
+    "face-api"
+  ],
+  "author": "EverDream Team",
+  "license": "Apache-2.0"
+}
